@@ -6,4 +6,4 @@
 
 ## Screenshot :100: 
 
-![Home](https://doc-0k-cc-docs.googleusercontent.com/docs/securesc/sf0l8mmvmfi06u5lsv129575e7n1573o/3a0fi1s8fhphqhr9k54vt46nl175tk4k/1475913600000/08592057900294700479/08592057900294700479/0B9iqIn8LtQ7gUGRhQ3J1RnViNWc?e=download&nonce=ffqugj9cjrcae&user=08592057900294700479&hash=ibaioun22si6ojpk2vo52msmmi5i95i4)
+![Home](https://lh3.googleusercontent.com/EvDAKq1oeZKeK8pIROoY9O0_6hhlRZ4NDqg-R7zLDV8wiz4kZMuuFZTOiPSOq_B7ffq9ANPHc9rRL5g=w1360-h638)
